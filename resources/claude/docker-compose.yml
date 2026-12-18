@@ -1,0 +1,20 @@
+services:
+  claude-engine:
+    build: .
+    container_name: jianghu-claude-engine
+    restart: unless-stopped
+    ports:
+      - "3456:3456"
+    environment:
+      - NODE_TLS_REJECT_UNAUTHORIZED=0
+      - CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
+      - DISABLE_TELEMETRY=1
+      - CLAUDE_CODE_DISABLE_AUTOUPDATES=1
+      - CC_HAHA_LOCAL_ACCESS_TOKEN=${CC_HAHA_LOCAL_ACCESS_TOKEN:-dev-token-jianghu}
+      - CORS_ALLOW_ALL=1
+      - SERVER_PORT=3456
+      - SERVER_HOST=0.0.0.0
+      - JIANGHU_REWRITE_LOCALHOST=1
+      - JIANGHU_HOST_GATEWAY=host.docker.internal
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

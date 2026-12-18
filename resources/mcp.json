@@ -1,0 +1,13 @@
+{
+  "_comment": "江湖工作台自带 MCP 模板。Electron 启动合并进 $CLAUDE_CONFIG_DIR/.claude.json 的 mcpServers（见 electron/main.cjs syncBundledMcp）。浏览器【全局默认】用 chrome-devtools-mcp --autoConnect：接管你正在运行的日常 Chrome（需 chrome://inspect 开 remote debugging），适合单会话。多任务项目里的对话会在各自 work_dir 写 .mcp.json（chrome-devtools --userDataDir <dir>/.chrome）覆盖此默认 → 每对话独立持久浏览器、并行不冲突。fofa 用 Bun 原生。占位符 {{BUN}}/{{FOFA_BUN}} 由 electron 替换。FOFA Key 在客户端「设置 → FOFA 空间测绘」填写。",
+  "mcpServers": {
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest", "--autoConnect"]
+    },
+    "fofa": {
+      "command": "{{BUN}}",
+      "args": ["run", "{{FOFA_BUN}}"]
+    }
+  }
+}

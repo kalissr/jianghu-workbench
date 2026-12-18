@@ -1,0 +1,11 @@
+# Two originals exceed GitHub's 100MB single-file limit.
+# They are stored as 40MB parts under _large-files/ (see README.md and
+# scripts/restore-large-files.ps1), and the originals are also attached to
+# the GitHub Release.
+/江湖工作台.exe
+/resources/app.asar
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log

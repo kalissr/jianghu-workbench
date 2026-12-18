@@ -4,6 +4,7 @@
 
 
 半成品有bug,无法使用叫AI修复
+<img width="2529" height="1101" alt="image" src="https://github.com/user-attachments/assets/cdcf9851-70c9-4ff5-9413-7550d442efd1" />
 
 第一次使用会引擎端口占用，自己修复即可
 

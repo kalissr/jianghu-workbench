@@ -7,7 +7,7 @@
 <img width="2529" height="1101" alt="image" src="https://github.com/user-attachments/assets/cdcf9851-70c9-4ff5-9413-7550d442efd1" />
 
 第一次使用会引擎端口占用，自己修复即可
-
+使用方法： 浏览器我已经登陆了一个url 现在开始挖掘漏洞 ai应用首先使用ai-docker挖掘，严格按照漏洞范围测试
 ## 目录结构
 
 ```

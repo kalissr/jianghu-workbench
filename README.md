@@ -1,6 +1,7 @@
 # 江湖工作台（jianghu-workbench）0.1.0
 
 白帽江湖工作台 Windows 便携版（Electron + Bun 引擎 + 内置工具链），面向授权安全研究 / SRC 挖洞 / 白盒审计的一体化桌面工作台。
+半成品有bug,无法使用叫AI修复
 
 ## 目录结构
 
